@@ -1,0 +1,13 @@
+Windows verification commands:
+winver
+systeminfo
+hostname
+ipconfig
+
+Kali Linux verification commands:
+uname -a
+cat /etc/os-release
+whoami
+hostname
+lscpu
+df -h
